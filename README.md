@@ -122,9 +122,8 @@ This dashboard empowers stakeholders to:
 **Riddhi K** 
 
 📧 khanvilkarr02@gmail.com
-
-Aspiring Data Analyst  
-Excel | Power BI | SQL | Data Visualization  
+ 
+Excel | Power BI | Data Visualization  
 
 ---
 
